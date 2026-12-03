@@ -5,12 +5,6 @@
 > **Version note:** This branch targets Spring Boot 4.x (Jakarta EE 11, Java 21+).
 > For Spring Boot 3.x see the [springboot/v3](../../tree/springboot/v3) branch.
 
-> **Pre-publish action required:**
-> **CICS Explorer SDK classpath entry** in
-> `cics-java-liberty-springboot-jpa-app/.classpath` references
-> `JE.JEE_V11_R0` (Jakarta EE 11). Verify the entry resolves in your installed
-> CICS Explorer SDK, then remove this notice.
-
 ## Overview
 
 This sample demonstrates a Spring Boot application that uses Spring Data JPA to access Db2 for z/OS data, deployed to a CICS Liberty JVM server. The application targets the employee sample table (`EMP`) supplied with Db2 for z/OS, and exposes REST endpoints to add, update, delete, and display employee records.
